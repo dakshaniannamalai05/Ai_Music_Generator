@@ -1,0 +1,17 @@
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large dataset (keep local, do not push to GitHub)
+maestro-v3.0.0-midi/
+*.zip
+
+# Generated audio/MIDI outputs
+*.mid
+*.wav
+
+# OS files
+.DS_Store
+Thumbs.db

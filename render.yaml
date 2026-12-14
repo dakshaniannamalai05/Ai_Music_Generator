@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: ai-music-generator
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /_stcore/health
+    autoDeploy: true

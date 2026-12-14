@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+*.pyc
+maestro-v3.0.0-midi
+*.ipynb
+*.mid
+*.wav
+model/music_lstm.pt
